@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T11:52",
+ "generated": "2026-12-09T16:54",
  "items": [
   {
    "id": "36061660736c618c51f81399c4bf529584cee72b",
@@ -57,7 +57,7 @@
    "kind": "ระบบกลางราชการ",
    "url": "https://job.ocsc.go.th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:49:49",
+   "last_ok": "2026-12-09T16:51:21",
    "error": null
   },
   {
@@ -75,7 +75,7 @@
    "kind": "กรม",
    "url": "https://person.anamai.moph.go.th/th/cms-of-34",
    "state": "ok",
-   "last_ok": "2026-12-09T11:49:54",
+   "last_ok": "2026-12-09T16:51:26",
    "error": null
   },
   {
@@ -84,7 +84,7 @@
    "kind": "กรม",
    "url": "https://ddc.moph.go.th/index.php",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:02",
+   "last_ok": "2026-12-09T16:51:31",
    "error": null
   },
   {
@@ -93,7 +93,7 @@
    "kind": "หน่วยงานเขต",
    "url": "https://hpc12.anamai.moph.go.th/th/applyjob",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:05",
+   "last_ok": "2026-12-09T16:51:36",
    "error": null
   },
   {
@@ -102,7 +102,7 @@
    "kind": "บอร์ดงาน MT",
    "url": "https://thaimedtechjob.com/webboard/index.php?action=.xml;type=rss;board=2.0;limit=40",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:07",
+   "last_ok": "2026-12-09T16:51:38",
    "error": null
   },
   {
@@ -120,7 +120,7 @@
    "kind": "สสจ.",
    "url": "https://ptn.moph.go.th/ptn/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:46:25",
+   "last_ok": "2026-12-09T16:46:21",
    "error": null
   },
   {
@@ -129,7 +129,7 @@
    "kind": "สสจ.",
    "url": "https://sasukpattani.thaijobjob.com/landing/landingmange.php",
    "state": "ok",
-   "last_ok": "2026-12-09T11:46:39",
+   "last_ok": "2026-12-09T16:46:34",
    "error": null
   },
   {
@@ -138,7 +138,7 @@
    "kind": "สสจ.",
    "url": "https://ylo.moph.go.th/webssj/Pr/pr_job{be2}",
    "state": "ok",
-   "last_ok": "2026-12-09T11:46:42",
+   "last_ok": "2026-12-09T16:46:38",
    "error": null
   },
   {
@@ -147,7 +147,7 @@
    "kind": "สสจ.",
    "url": "https://ylo.thaijobjob.com/landing/landingmange.php",
    "state": "ok",
-   "last_ok": "2026-12-09T11:46:45",
+   "last_ok": "2026-12-09T16:46:41",
    "error": null
   },
   {
@@ -156,7 +156,7 @@
    "kind": "สสจ.",
    "url": "https://ntwo.moph.go.th/moph-nwt/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:12",
+   "last_ok": "2026-12-09T16:51:44",
    "error": null
   },
   {
@@ -165,7 +165,7 @@
    "kind": "รพ.ศูนย์",
    "url": "https://www.yalahospital.go.th/yrhweb/job_list.php",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:15",
+   "last_ok": "2026-12-09T16:51:47",
    "error": null
   },
   {
@@ -174,7 +174,7 @@
    "kind": "รพ.ทั่วไป",
    "url": "https://www.betonghospital.net/BTH-new-web/News/index.html",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:18",
+   "last_ok": "2026-12-09T16:51:50",
    "error": null
   },
   {
@@ -183,7 +183,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://www.bnshos.com/รับสมัครงาน",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:20",
+   "last_ok": "2026-12-09T16:51:53",
    "error": null
   },
   {
@@ -192,7 +192,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://thantohos.moph.go.th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:46:49",
+   "last_ok": "2026-12-09T16:46:44",
    "error": null
   },
   {
@@ -201,7 +201,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://www.yahahospital.go.th/website/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:23",
+   "last_ok": "2026-12-09T16:51:56",
    "error": null
   },
   {
@@ -210,7 +210,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://ramanhospital.org/19/?cat=3",
    "state": "ok",
-   "last_ok": "2026-12-09T11:46:54",
+   "last_ok": "2026-12-09T16:46:49",
    "error": null
   },
   {
@@ -219,7 +219,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://kabanghospital.go.th/kabang/category/สมัครบุคลากร/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:47:00",
+   "last_ok": "2026-12-09T16:46:55",
    "error": null
   },
   {
@@ -228,7 +228,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://www.kpnhospital.com/?cat=18",
    "state": "ok",
-   "last_ok": "2026-12-09T11:50:30",
+   "last_ok": "2026-12-09T16:52:06",
    "error": null
   },
   {
@@ -264,7 +264,7 @@
    "kind": "รพ.ชุมชน",
    "url": "http://yaranghospital.com/web/index.php/ข่าวประชาสัมพันธ์/รับสมัครงาน",
    "state": "ok",
-   "last_ok": "2026-12-09T11:47:18",
+   "last_ok": "2026-12-09T16:47:13",
    "error": null
   },
   {
@@ -273,7 +273,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://www.yaringhospital.go.th/yrih/home.php?category=สมัครงาน",
    "state": "ok",
-   "last_ok": "2026-12-09T11:47:21",
+   "last_ok": "2026-12-09T16:47:15",
    "error": null
   },
   {
@@ -282,7 +282,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://kaphohos.moph.go.th/im/index.php",
    "state": "ok",
-   "last_ok": "2026-12-09T11:51:48",
+   "last_ok": "2026-12-09T16:53:25",
    "error": null
   },
   {
@@ -291,7 +291,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://tyd.moph.go.th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:47:29",
+   "last_ok": "2026-12-09T16:47:21",
    "error": null
   },
   {
@@ -301,7 +301,7 @@
    "url": "https://maelan.moph.go.th/Web/",
    "state": "ok",
    "last_ok": "2026-12-09T11:47:34",
-   "error": null
+   "error": "RuntimeError: HTTP 503"
   },
   {
    "name": "รพ.สมเด็จพระยุพราชสายบุรี",
@@ -327,7 +327,7 @@
    "kind": "รพ.ชุมชน",
    "url": "http://maikaenhos.moph.go.th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:48:02",
+   "last_ok": "2026-12-09T16:49:39",
    "error": null
   },
   {
@@ -345,7 +345,7 @@
    "kind": "รพ.ทั่วไป",
    "url": "https://narahospital.moph.go.th/th/news/category/14764-สมัครงาน",
    "state": "ok",
-   "last_ok": "2026-12-09T11:51:51",
+   "last_ok": "2026-12-09T16:53:29",
    "error": null
   },
   {
@@ -354,7 +354,7 @@
    "kind": "รพ.ทั่วไป",
    "url": "https://kolokhospital.com/category/jobs",
    "state": "ok",
-   "last_ok": "2026-12-09T11:51:55",
+   "last_ok": "2026-12-09T16:53:33",
    "error": null
   },
   {
@@ -363,7 +363,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://takbaihospital.moph.go.th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:51:57",
+   "last_ok": "2026-12-09T16:53:35",
    "error": null
   },
   {
@@ -372,7 +372,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://bachohospital.moph.go.th/category/job-news/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:01",
+   "last_ok": "2026-12-09T16:53:40",
    "error": null
   },
   {
@@ -381,7 +381,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://yingohospital.moph.go.th/feed/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:48:06",
+   "last_ok": "2026-12-09T16:49:42",
    "error": null
   },
   {
@@ -390,7 +390,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://rangae.moph.go.th/web_68/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:48:18",
+   "last_ok": "2026-12-09T16:49:54",
    "error": null
   },
   {
@@ -408,7 +408,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://choaironghospital.org/สมัครงาน/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:06",
+   "last_ok": "2026-12-09T16:53:46",
    "error": null
   },
   {
@@ -417,7 +417,7 @@
    "kind": "รพ.ชุมชน",
    "url": "https://sukhirinhospital.moph.go.th/myapp/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:08",
+   "last_ok": "2026-12-09T16:53:48",
    "error": null
   },
   {
@@ -462,7 +462,7 @@
    "kind": "อบจ.",
    "url": "https://www.pattanipao.go.th/news/?cid=4",
    "state": "ok",
-   "last_ok": "2026-12-09T11:49:05",
+   "last_ok": "2026-12-09T16:50:39",
    "error": null
   },
   {
@@ -471,7 +471,7 @@
    "kind": "อบจ.",
    "url": "https://yalapao.go.th/th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:15",
+   "last_ok": "2026-12-09T16:53:53",
    "error": null
   },
   {
@@ -480,7 +480,7 @@
    "kind": "อบจ.",
    "url": "https://www.narathiwatpao.go.th/news/jobs/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:49:09",
+   "last_ok": "2026-12-09T16:50:43",
    "error": null
   },
   {
@@ -489,7 +489,7 @@
    "kind": "มหาวิทยาลัย",
    "url": "https://job.yru.ac.th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:49:13",
+   "last_ok": "2026-12-09T16:50:46",
    "error": null
   },
   {
@@ -498,7 +498,7 @@
    "kind": "มหาวิทยาลัย",
    "url": "https://www.pnu.ac.th/category/recruit-th/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:20",
+   "last_ok": "2026-12-09T16:53:57",
    "error": null
   },
   {
@@ -507,7 +507,7 @@
    "kind": "มหาวิทยาลัย",
    "url": "https://www.psu.ac.th/pattani/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:21",
+   "last_ok": "2026-12-09T16:54:01",
    "error": null
   },
   {
@@ -516,7 +516,7 @@
    "kind": "เอกชน",
    "url": "https://www.siroroshospital.com/jobs.php",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:23",
+   "last_ok": "2026-12-09T16:54:03",
    "error": null
   },
   {
@@ -525,7 +525,7 @@
    "kind": "เอกชน",
    "url": "https://rajnarahospital.com/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:26",
+   "last_ok": "2026-12-09T16:54:06",
    "error": null
   },
   {
@@ -534,7 +534,7 @@
    "kind": "เว็บหางาน",
    "url": "https://www.jobthai.com/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:52:39",
+   "last_ok": "2026-12-09T16:54:18",
    "error": null
   },
   {
@@ -543,7 +543,7 @@
    "kind": "เว็บหางาน",
    "url": "https://th.jobsdb.com/",
    "state": "ok",
-   "last_ok": "2026-12-09T11:49:23",
+   "last_ok": "2026-12-09T16:50:56",
    "error": null
   },
   {
